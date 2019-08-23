@@ -1,4 +1,4 @@
-![Interface](https://ibb.co/XVzF0Jz)
+![Interface](https://imgur.com/QhsaCXH)
 +++++++++++
 Battle Ship
  New Game
