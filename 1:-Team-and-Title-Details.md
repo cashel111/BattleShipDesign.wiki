@@ -9,3 +9,9 @@ The team members are:
 * Liam          - 100568964
 * Dom           - 101942116
 
+Pages:
+* [Overview of the Gameplay.](https://github.com/cashel111/BattleShipDesign/wiki/2:-Overview-of-the-Gameplay)
+* [Game Screens and Flow.](https://github.com/cashel111/BattleShipDesign/wiki/3:-Game-Screens-and-Flow)
+* [User Interface.](https://github.com/cashel111/BattleShipDesign/wiki/4:-User-Interface)
+* [Gameplay](https://github.com/cashel111/BattleShipDesign/wiki/5:-Gameplay)
+* [Assets}(https://github.com/cashel111/BattleShipDesign/wiki/6:-Assets)
