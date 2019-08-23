@@ -1,1 +1,2 @@
-text will go here
+Battleship is a game about skill, chance and strategy!
+You and an opponent take turns unleashing shots towards your enemy to try and sink their fleet, before they can sink yours...
