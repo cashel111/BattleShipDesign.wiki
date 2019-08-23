@@ -1,0 +1,15 @@
+List of game assets required.
+
+==Images==
+* Background texture (water?)
+* Grid overlay
+===Sprites===
+* Ship
+** Damaged version
+* Explosions
+** In water
+** On ship
+==Audio==
+* Explosion sound
+* Announcer: "Missed"
+* Announcer: "Battleship sunk!"
