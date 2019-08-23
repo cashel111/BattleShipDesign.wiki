@@ -14,4 +14,4 @@ Pages:
 * [Game Screens and Flow.](https://github.com/cashel111/BattleShipDesign/wiki/3:-Game-Screens-and-Flow)
 * [User Interface.](https://github.com/cashel111/BattleShipDesign/wiki/4:-User-Interface)
 * [Gameplay](https://github.com/cashel111/BattleShipDesign/wiki/5:-Gameplay)
-* [Assets}(https://github.com/cashel111/BattleShipDesign/wiki/6:-Assets)
+* [Assets](https://github.com/cashel111/BattleShipDesign/wiki/6:-Assets)
