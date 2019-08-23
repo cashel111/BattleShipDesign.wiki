@@ -3,6 +3,7 @@ List of game assets required.
 ==Images==
 * Background texture (water?)
 * Grid overlay
+* Icons for menu buttons
 ===Sprites===
 * Ship
 ** Damaged version
@@ -13,3 +14,4 @@ List of game assets required.
 * Explosion sound
 * Announcer: "Missed"
 * Announcer: "Battleship sunk!"
+* Music (for menus?)
