@@ -21,3 +21,5 @@ To put your ship on the battle just click and drag the ship to your desire posit
 
 To fire at the enemy ship, you select a grid and the a sequence will play to show you if your attack hit the enemy or not.
 
+
+![Capture5](https://user-images.githubusercontent.com/54171342/63583018-81f0d880-c5dd-11e9-86f6-1b7e44a426ee.PNG)
