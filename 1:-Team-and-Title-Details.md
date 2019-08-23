@@ -1,6 +1,6 @@
 Welcome to the BattleShipDesign wiki!
 
-This is Where we are designing a BattleShip game.
+This is where we are designing a BattleShip game.
 
 The team members are:
 * Gavin         - 102111727
