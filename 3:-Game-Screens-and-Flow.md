@@ -1,4 +1,4 @@
-![Interface](https://imgur.com/QhsaCXH)
+![](https://imgur.com/QhsaCXH)
 +++++++++++
 Battle Ship
  New Game
