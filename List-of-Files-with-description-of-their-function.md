@@ -55,6 +55,10 @@ Uses the SwinGame SDK
 
 This file draws the menus and gets player interaction with the menus. The file creates the structure of the menus (via constants), has calls for different menu handling functions (main, setup, etc.), draws the main menu to the screen, draws the game menu, draws the settings menu, draws top-level menu buttons, draws menus at specific levels, determines if the mouse is over menu buttons, and gets click inputs.
 
+* UtilityFunctions.vb
+
+Processes mouse input, draws various areas on the screen, draws the ships, draws messages, draws the background, and adds visual effects and animations.
+
 # Model Folder (can be seen as a game assets folder)
 * AIHardPlayer.vb
 
