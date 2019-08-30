@@ -35,3 +35,7 @@ GameResources is responsible for loading fonts, loading images (backgrounds, dep
 The file is also used display a loading screen, a game intro screen, show generic messages, and end a loading screen.
 
 The file has functions regarding font loading, sound loading, and freeing resources from memory.
+
+* GameState.vb
+
+This file is one enumerated list with various game states.
