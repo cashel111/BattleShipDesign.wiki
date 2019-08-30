@@ -1,3 +1,6 @@
+# Main Files
+
+
 * DeploymentController.vb
 
 This file is responsible for controlling the phase where players place their ships. 
@@ -42,7 +45,7 @@ This file is one enumerated list with various game states.
 
 
 
-Model Folder (can be seen as a game assets folder)
+# Model Folder (can be seen as a game assets folder)
 * AIHardPlayer.vb
 
 This file controls the game logic for playing against a hard opponent. This includes some of the strategies mentioned in the gameplay section of this wiki. It will search around confirmed hits until it has sunken the ship originally hit.
