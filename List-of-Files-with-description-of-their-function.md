@@ -49,6 +49,12 @@ This file uses the SwinGame SDK.
 
 This file controls displaying and collecting high score data, loads the scores from the highscores.txt text file, saves scores, draws the high scores to the screen, handles top score screen user input, and reads the player's name.
 
+* MenuController.vb
+
+Uses the SwinGame SDK
+
+This file draws the menus and gets player interaction with the menus. The file creates the structure of the menus (via constants), has calls for different menu handling functions (main, setup, etc.), draws the main menu to the screen, draws the game menu, draws the settings menu, draws top-level menu buttons, draws menus at specific levels, determines if the mouse is over menu buttons, and gets click inputs.
+
 # Model Folder (can be seen as a game assets folder)
 * AIHardPlayer.vb
 
