@@ -43,7 +43,11 @@ The file has functions regarding font loading, sound loading, and freeing resour
 
 This file is one enumerated list with various game states.
 
+* HighScoreController.vb
 
+This file uses the SwinGame SDK.
+
+This file controls displaying and collecting high score data, loads the scores from the highscores.txt text file, saves scores, draws the high scores to the screen, handles top score screen user input, and reads the player's name.
 
 # Model Folder (can be seen as a game assets folder)
 * AIHardPlayer.vb
