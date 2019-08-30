@@ -114,3 +114,15 @@ Redraws the grid with updated graphics as the ships are placed.
 * Ship.vb
 
 This file collects the data contained to describe a ship, including name, size, position, hits and direction.
+
+* ShipName.vb
+
+This file is one enumerated list for ship names with associated values: None = 0, Tug = 1, Submarine = 2, Destroyer = 3, Battleship = 4, and AircraftCarrier = 5.
+
+* Title.vb
+
+This file stores the tile class which defines what properties each title can possess.
+
+* TitleView.vb
+
+The file is one enumerated list of different visible elements per tile.
