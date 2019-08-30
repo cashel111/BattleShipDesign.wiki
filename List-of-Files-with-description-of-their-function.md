@@ -54,3 +54,25 @@ This file controls displaying and collecting high score data, loads the scores f
 
 This file controls the game logic for playing against a hard opponent. This includes some of the strategies mentioned in the gameplay section of this wiki. It will search around confirmed hits until it has sunken the ship originally hit.
 The logic of how it does this is quite well recorded, but also fairly comlicated (as you might expect from the hard AI)
+
+* AIMediumPlayer.vb
+
+This file controls the medium computer opponent. It is basically a very slimmed down version of the hard player.
+This only records when it has hit the player then tries to sink that ship. (does not account for the 'advanced strategy mentioned in the Gameplay page of this wiki).
+
+* AIOptions.vb
+
+This file enumerates the three different AI difficulty options, and describes their strategies (in short)
+
+***NOTE*** There seems to be a file missing, AIEasy.vb
+
+* AIPlayer.vb
+
+This is the base file for the AI players (both Medium and Hard inherit from this file for basic functionally).
+It can randomly deploy ships, and randomly target coordinates.
+
+* AttackResult.vb
+
+As the name suggests, this file will return when asked, if a certain shot has hit a ship or not. If it is a hit it will record what ship has been hit.
+
+* 
