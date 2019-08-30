@@ -39,3 +39,11 @@ The file has functions regarding font loading, sound loading, and freeing resour
 * GameState.vb
 
 This file is one enumerated list with various game states.
+
+
+
+Model Folder (can be seen as a game assets folder)
+* AIHardPlayer.vb
+
+This file controls the game logic for playing against a hard opponent. This includes some of the strategies mentioned in the gameplay section of this wiki. It will search around confirmed hits until it has sunken the ship originally hit.
+The logic of how it does this is quite well recorded, but also fairly comlicated (as you might expect from the hard AI)
