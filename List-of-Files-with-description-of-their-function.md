@@ -9,5 +9,8 @@ The GameController is responsible for controlling the game, managing user input,
 
 * GameLogic.vb
 
-The GameLogic opens a graphics window at 800 by 600 pixels, loads file resources (sound, graphics, etc.), plays music called "background", starts the game loop.
+The GameLogic opens a graphics window at 800 by 600 pixels, loads file resources (sound, graphics, etc.), plays music called "background", and then starts the game loop.
 
+The game loop gets user input and draws to the screen until the user either closes the window or the user quits via the menus
+
+The music is then stopped and all files are freed from memory.
