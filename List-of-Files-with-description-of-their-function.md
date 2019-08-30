@@ -84,4 +84,33 @@ It can randomly deploy ships, and randomly target coordinates.
 
 As the name suggests, this file will return when asked, if a certain shot has hit a ship or not. If it is a hit it will record what ship has been hit.
 
-* 
+* BattleShipsGame.vb
+
+This file is essentially a game logic controller that handles the turn changeover, adding the players to the game, and checking to see if players are destroyed.
+
+* Direction.vb
+
+This is a (possibly redundant) enumeration file that defines the two directions ships can be placed. Left-Right and Up-Down.
+
+* ISeaGrid.vb
+This is an interface file that allows the players to interact and shoot each others grids.
+
+* Player.vb
+
+This file handles the details regarding a player, like collecting a grid for them and taking the input to use a shot data.
+
+* ResultOfAttack.vb
+
+This file enumerates the possible shot options. Hit, Miss, Destroyed, ShotAlready and Gameover.
+
+* SeaGrid.vb
+
+As the name suggests this is the grid that players fire at and place their fleet on.
+
+* SeaGridAdapter.vb
+
+Redraws the grid with updated graphics as the ships are placed.
+
+* Ship.vb
+
+This file collects the data contained to describe a ship, including name, size, position, hits and direction.
