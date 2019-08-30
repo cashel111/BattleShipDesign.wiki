@@ -1,3 +1,8 @@
+* EndingGameController.vb
+
+This file is responsible for managing the interactions at the end of the game.
+This only contains two methods, one for drawing the screen that summarizes the game, and one just takes any further input from the player and moves to the highscore screen.
+
 * GameController.vb
 
 The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game. In other words is tracks making a new game, the attack choices, the user input for ship placement, drawing to the screen, and handling of which state the game is in.
