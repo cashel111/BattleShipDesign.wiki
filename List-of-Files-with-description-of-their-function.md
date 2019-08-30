@@ -1,3 +1,8 @@
+* DiscoveryController.vb
+
+This file handles the 'battle phase'.
+This includes the mouse clicks for selecting tiles to attack, opening the game menu and drawing the game during the attack phase.
+
 * EndingGameController.vb
 
 This file is responsible for managing the interactions at the end of the game.
