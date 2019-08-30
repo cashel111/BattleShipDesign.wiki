@@ -70,7 +70,6 @@ This only records when it has hit the player then tries to sink that ship. (does
 
 This file enumerates the three different AI difficulty options, and describes their strategies (in short)
 
-***NOTE*** There seems to be a file missing, AIEasy.vb
 
 * AIPlayer.vb
 
