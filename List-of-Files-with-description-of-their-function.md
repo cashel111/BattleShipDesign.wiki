@@ -19,3 +19,13 @@ The GameLogic opens a graphics window at 800 by 600 pixels, loads file resources
 The game loop gets user input and draws to the screen until the user either closes the window or the user quits via the menus
 
 The music is then stopped and all files are freed from memory.
+
+* GameResources.vb
+
+The GameResources file uses the SwinGame SDK.
+
+GameResources is responsible for loading fonts, loading images (backgrounds, deployment buttons, ships, explosions), loading sounds, and loading music. The file then defines functions to return said resources.
+
+The file is also used display a loading screen, a game intro screen, show generic messages, and end a loading screen.
+
+The file has functions regarding font loading, sound loading, and freeing resources from memory.
