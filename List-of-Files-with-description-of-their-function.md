@@ -4,8 +4,9 @@
 * DeploymentController.vb
 
 This file is responsible for controlling the phase where players place their ships. 
-NOTE: there are quite a few functional looking lines of code commented out, maybe a cause for further investigation.
-This also includes a random placement function.
+
+**NOTE: there are quite a few functional looking lines of code commented out, maybe a cause for further investigation.**
+**This also includes a random placement function.**
 
 * DiscoveryController.vb
 
