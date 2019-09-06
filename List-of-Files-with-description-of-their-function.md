@@ -94,6 +94,7 @@ This file is essentially a game logic controller that handles the turn changeove
 This is a (possibly redundant) enumeration file that defines the two directions ships can be placed. Left-Right and Up-Down.
 
 * ISeaGrid.vb
+
 This is an interface file that allows the players to interact and shoot each others grids.
 
 * Player.vb
